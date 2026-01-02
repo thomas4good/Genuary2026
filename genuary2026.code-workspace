@@ -1,0 +1,26 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "liveServer.settings.root": "/",
+        "liveServer.settings.CustomBrowser": "chrome",
+        "liveServer.settings.port": 5500,
+        "files.associations": {
+            "*.js": "javascript"
+        },
+        "editor.fontSize": 14,
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.wordWrap": "on"
+    },
+    "extensions": {
+        "recommendations": [
+            "ritwickdey.liveserver",
+            "ms-vscode.vscode-javascript",
+            "bradlc.vscode-tailwindcss"
+        ]
+    }
+}
